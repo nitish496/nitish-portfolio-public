@@ -171,7 +171,7 @@ export const projects = [
       role: 'I came up with the idea and the safety rules, wrote the backend and set up the deployment. The frontend and the tests were built with Claude Code.',
       next: 'Verify the Gemini planner against a live key; it is implemented and covered by mocked tests but stays disabled until the free tier is confirmed.',
     },
-    links: { repo: null, live: null, contact: contact('SPRINIX') },
+    links: { repo: 'https://github.com/nitish496/SPRINIX-public', live: null, contact: contact('SPRINIX') },
     evidence: [
       'sprinix/README.md',
       'sprinix/CODE.md',
@@ -475,7 +475,7 @@ export const projects = [
       role: 'Built with friends for my second-year ECA project. I did the frontend and backend; my friends did the design and hardware.',
       next: null,
     },
-    links: { repo: null, live: 'https://vision-ballot.vercel.app', contact: contact('Vision Ballot') },
+    links: { repo: 'https://github.com/nitish496/vision-ballot-public', live: 'https://vision-ballot.vercel.app', contact: contact('Vision Ballot') },
     evidence: ['nitish-portfolio/index.html (Vision Ballot card)'],
     verified: 'self-reported',
   },

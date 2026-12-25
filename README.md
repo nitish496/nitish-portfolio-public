@@ -1,12 +1,19 @@
-<a href="https://nitish-vc.vercel.app"><img src="social-card.jpg" alt="I build AI agents that ask before they act. An orange robot arm holds the H above the full name, T. Nitish Venkateswara Chowdary, in 3D letters." width="100%"></a>
+<a href="https://nitish-vc.vercel.app"><img src="social-card.jpg" alt="An orange robot arm holds a letter above Nitish Chowdary's portfolio title" width="100%"></a>
 
-# Portfolio of T. Nitish Venkateswara Chowdary
+# Nitish Chowdary · Portfolio
 
-[Live site](https://nitish-vc.vercel.app) | [Printable résumé](resume.html)
+**A 3D portfolio about building tools that ask before they act.**
 
-I build AI agents that ask before they act, so the site does too. A robot arm rides down the page with you. It wants to put the H in my name, press a shutter, move a container, and it does none of it until you say yes.
+[Explore the live site](https://nitish-vc.vercel.app) · [Open the printable résumé](https://nitish-vc.vercel.app/resume.html) · [MIT license](LICENSE)
 
-Hand-written HTML, CSS and ES modules. No framework, no build step, no CDNs, no trackers. Everything is self-hosted, so the strict CSP in `vercel.json` (`script-src 'self'`) holds.
+A robot arm follows the page as you scroll. You decide when it moves a container, presses a shutter, or demonstrates a build. The case studies, search, and résumé are also available with WebGL disabled.
+
+`HTML` · `CSS` · `JavaScript ES modules` · `Three.js`
+
+| Find | Public source |
+| --- | --- |
+| Reviewable CSV workflows | [SPRINIX](https://github.com/nitish496/SPRINIX-public) |
+| Election coursework demo | [Vision Ballot](https://github.com/nitish496/vision-ballot-public) |
 
 ## How the 3D works
 
@@ -65,3 +72,5 @@ Edit the site data used by `resume.html`. Visitors can print the page or save it
 Vercel serves the repository root as static files (framework: Other, no build command). `.vercelignore` keeps the README, `docs/` and `tools/` out of the deployment. Pushing to `main` deploys production; any other branch gets a preview URL.
 
 To undo an update, revert its Git commit and push the revert.
+
+Original site code is covered by [MIT](LICENSE). See the [license scope](LICENSE-SCOPE.md) for artwork, media, and third-party files.
