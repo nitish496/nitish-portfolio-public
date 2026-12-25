@@ -1,0 +1,8 @@
+/* Printing the site prints its words. The résumé has its own page and PDF. */
+#stage, .nav, .ask, .gl-only, .js-only, .toasts, dialog, .build-video { display: none !important; }
+body { font-size: 11pt; }
+* { color: #000 !important; }
+html, .contact { background: none !important; color: #000 !important; }
+.build, .hero, .contact-in { min-height: 0 !important; padding: 8pt 0 !important; }
+
+.grounds, .pass-front, .sweep { display: none !important; }

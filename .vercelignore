@@ -1,0 +1,8 @@
+backup-*
+original-*
+build.py
+*.zip
+.DS_Store
+README.md
+docs/
+tools/
